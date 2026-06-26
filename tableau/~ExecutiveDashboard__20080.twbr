@@ -1,0 +1,1958 @@
+<?xml version='1.0' encoding='utf-8' ?>
+
+<!-- build 20262.26.0603.1643                               -->
+<workbook original-version='18.1' source-build='2026.2.0 (20262.26.0603.1643)' source-platform='win' version='18.1' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <document-format-change-manifest>
+    <AccessibleZoneTabOrder />
+    <AnimationOnByDefault />
+    <AutoCreateAndUpdateDSDPhoneLayouts />
+    <BasicButtonObject />
+    <CollapsiblePane />
+    <IntuitiveSorting />
+    <IntuitiveSorting_SP2 />
+    <MapboxVectorStylesAndLayers />
+    <MarkAnimation />
+    <ObjectModelEncapsulateLegacy />
+    <ObjectModelTableType />
+    <SchemaViewerObjectModel />
+    <SetMembershipControl />
+    <SheetIdentifierTracking />
+    <WindowsPersistSimpleIdentifiers />
+    <WorksheetBackgroundTransparency />
+    <ZoneBackgroundTransparency />
+    <ZoneVisibilityControl />
+  </document-format-change-manifest>
+  <preferences>
+    <preference name='ui.encoding.shelf.height' value='24' />
+    <preference name='ui.shelf.height' value='26' />
+  </preferences>
+  <datasources>
+    <datasource caption='dashboard_sales_data (dashboard_sales_data)' inline='true' name='federated.0txtq1b06xm1u211slaa00vhvuqb' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='dashboard_sales_data' name='excel-direct.0j08lk31u26mpe15na0uz093ozo9'>
+            <connection class='excel-direct' cleaning='no' compat='no' dataRefreshTime='' filename='Data/part4/dashboard_sales_data.xlsx' interpretationMode='0' password='' server='' validate='no' />
+          </named-connection>
+        </named-connections>
+        <relation connection='excel-direct.0j08lk31u26mpe15na0uz093ozo9' name='dashboard_sales_data' table='[dashboard_sales_data$]' type='table'>
+          <columns gridOrigin='A1:T4201:no:A1:T4201:0' header='yes' outcome='6'>
+            <column datatype='string' name='order_id' ordinal='0' />
+            <column datatype='date' name='order_date' ordinal='1' />
+            <column datatype='date' name='ship_date' ordinal='2' />
+            <column datatype='string' name='customer_id' ordinal='3' />
+            <column datatype='string' name='customer_segment' ordinal='4' />
+            <column datatype='string' name='region' ordinal='5' />
+            <column datatype='string' name='state' ordinal='6' />
+            <column datatype='string' name='city' ordinal='7' />
+            <column datatype='string' name='category' ordinal='8' />
+            <column datatype='string' name='sub_category' ordinal='9' />
+            <column datatype='string' name='product_name' ordinal='10' />
+            <column datatype='string' name='ship_mode' ordinal='11' />
+            <column datatype='real' name='sales' ordinal='12' />
+            <column datatype='integer' name='quantity' ordinal='13' />
+            <column datatype='real' name='discount' ordinal='14' />
+            <column datatype='real' name='profit' ordinal='15' />
+            <column datatype='integer' name='return_flag' ordinal='16' />
+            <column datatype='integer' name='delivery_days' ordinal='17' />
+            <column datatype='real' name='customer_rating' ordinal='18' />
+            <column datatype='string' name='campaign_channel' ordinal='19' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[dashboard_sales_data]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='integer' name='context'>0</attribute>
+              <attribute datatype='string' name='gridOrigin'>&quot;A1:T4201:no:A1:T4201:0&quot;</attribute>
+              <attribute datatype='boolean' name='header'>true</attribute>
+              <attribute datatype='integer' name='outcome'>6</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>order_id</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[order_id]</local-name>
+            <parent-name>[dashboard_sales_data]</parent-name>
+            <remote-alias>order_id</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RUS_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[dashboard!sales!data_73ED1C8ED50E48B599FBBA3FC516EFDB]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>order_date</remote-name>
+            <remote-type>7</remote-type>
+            <local-name>[order_date]</local-name>
+            <parent-name>[dashboard_sales_data]</parent-name>
+            <remote-alias>order_date</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>date</local-type>
+            <aggregation>Year</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;DATE&quot;</attribute>
+            </attributes>
+            <object-id>[dashboard!sales!data_73ED1C8ED50E48B599FBBA3FC516EFDB]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>ship_date</remote-name>
+            <remote-type>7</remote-type>
+            <local-name>[ship_date]</local-name>
+            <parent-name>[dashboard_sales_data]</parent-name>
+            <remote-alias>ship_date</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>date</local-type>
+            <aggregation>Year</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;DATE&quot;</attribute>
+            </attributes>
+            <object-id>[dashboard!sales!data_73ED1C8ED50E48B599FBBA3FC516EFDB]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>customer_id</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[customer_id]</local-name>
+            <parent-name>[dashboard_sales_data]</parent-name>
+            <remote-alias>customer_id</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RUS_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[dashboard!sales!data_73ED1C8ED50E48B599FBBA3FC516EFDB]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>customer_segment</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[customer_segment]</local-name>
+            <parent-name>[dashboard_sales_data]</parent-name>
+            <remote-alias>customer_segment</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RUS_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[dashboard!sales!data_73ED1C8ED50E48B599FBBA3FC516EFDB]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>region</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[region]</local-name>
+            <parent-name>[dashboard_sales_data]</parent-name>
+            <remote-alias>region</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RUS_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[dashboard!sales!data_73ED1C8ED50E48B599FBBA3FC516EFDB]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>state</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[state]</local-name>
+            <parent-name>[dashboard_sales_data]</parent-name>
+            <remote-alias>state</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RUS_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[dashboard!sales!data_73ED1C8ED50E48B599FBBA3FC516EFDB]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>city</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[city]</local-name>
+            <parent-name>[dashboard_sales_data]</parent-name>
+            <remote-alias>city</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RUS_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[dashboard!sales!data_73ED1C8ED50E48B599FBBA3FC516EFDB]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>category</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[category]</local-name>
+            <parent-name>[dashboard_sales_data]</parent-name>
+            <remote-alias>category</remote-alias>
+            <ordinal>8</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RUS_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[dashboard!sales!data_73ED1C8ED50E48B599FBBA3FC516EFDB]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>sub_category</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[sub_category]</local-name>
+            <parent-name>[dashboard_sales_data]</parent-name>
+            <remote-alias>sub_category</remote-alias>
+            <ordinal>9</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RUS_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[dashboard!sales!data_73ED1C8ED50E48B599FBBA3FC516EFDB]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>product_name</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[product_name]</local-name>
+            <parent-name>[dashboard_sales_data]</parent-name>
+            <remote-alias>product_name</remote-alias>
+            <ordinal>10</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RUS_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[dashboard!sales!data_73ED1C8ED50E48B599FBBA3FC516EFDB]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>ship_mode</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[ship_mode]</local-name>
+            <parent-name>[dashboard_sales_data]</parent-name>
+            <remote-alias>ship_mode</remote-alias>
+            <ordinal>11</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RUS_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[dashboard!sales!data_73ED1C8ED50E48B599FBBA3FC516EFDB]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>sales</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[sales]</local-name>
+            <parent-name>[dashboard_sales_data]</parent-name>
+            <remote-alias>sales</remote-alias>
+            <ordinal>12</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[dashboard!sales!data_73ED1C8ED50E48B599FBBA3FC516EFDB]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>quantity</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[quantity]</local-name>
+            <parent-name>[dashboard_sales_data]</parent-name>
+            <remote-alias>quantity</remote-alias>
+            <ordinal>13</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[dashboard!sales!data_73ED1C8ED50E48B599FBBA3FC516EFDB]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>discount</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[discount]</local-name>
+            <parent-name>[dashboard_sales_data]</parent-name>
+            <remote-alias>discount</remote-alias>
+            <ordinal>14</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[dashboard!sales!data_73ED1C8ED50E48B599FBBA3FC516EFDB]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>profit</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[profit]</local-name>
+            <parent-name>[dashboard_sales_data]</parent-name>
+            <remote-alias>profit</remote-alias>
+            <ordinal>15</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[dashboard!sales!data_73ED1C8ED50E48B599FBBA3FC516EFDB]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>return_flag</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[return_flag]</local-name>
+            <parent-name>[dashboard_sales_data]</parent-name>
+            <remote-alias>return_flag</remote-alias>
+            <ordinal>16</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[dashboard!sales!data_73ED1C8ED50E48B599FBBA3FC516EFDB]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>delivery_days</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[delivery_days]</local-name>
+            <parent-name>[dashboard_sales_data]</parent-name>
+            <remote-alias>delivery_days</remote-alias>
+            <ordinal>17</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[dashboard!sales!data_73ED1C8ED50E48B599FBBA3FC516EFDB]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>customer_rating</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[customer_rating]</local-name>
+            <parent-name>[dashboard_sales_data]</parent-name>
+            <remote-alias>customer_rating</remote-alias>
+            <ordinal>18</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[dashboard!sales!data_73ED1C8ED50E48B599FBBA3FC516EFDB]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>campaign_channel</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[campaign_channel]</local-name>
+            <parent-name>[dashboard_sales_data]</parent-name>
+            <remote-alias>campaign_channel</remote-alias>
+            <ordinal>19</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RUS_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[dashboard!sales!data_73ED1C8ED50E48B599FBBA3FC516EFDB]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='ProfitMargin' datatype='real' name='[Calculation_1343070134423552]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='SUM([profit]) / SUM([sales])' />
+      </column>
+      <column caption='Cost' datatype='real' name='[Calculation_1343070134886401]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='SUM([sales]) - SUM([profit])' />
+      </column>
+      <column caption='Average Order Value' datatype='real' name='[Calculation_1343070134935554]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='SUM([sales]) / COUNTD([order_id])' />
+      </column>
+      <column caption='Return Rate' datatype='real' name='[Calculation_1343070135115779]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='SUM(IF [return_flag] = 1 THEN 1 ELSE 0 END) / COUNT([order_id])' />
+      </column>
+      <column caption='Days to Ship' datatype='integer' name='[Calculation_1343070135570436]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='DATEDIFF(&apos;day&apos;, [order_date], [ship_date])' />
+      </column>
+      <column caption='Shipping Delay Bucket' datatype='string' name='[Calculation_1343070135627781]' role='dimension' type='nominal'>
+        <calculation class='tableau' formula='IF [Calculation_1343070135570436] &lt;= 1 THEN &quot;Same/Next Day&quot;&#13;&#10;ELSEIF [Calculation_1343070135570436] &lt;= 3 THEN &quot;2-3 Days&quot;&#13;&#10;ELSEIF [Calculation_1343070135570436] &lt;= 7 THEN &quot;4-7 Days&quot;&#13;&#10;ELSE &quot;8+ Days&quot;&#13;&#10;END' />
+      </column>
+      <column caption='dashboard_sales_data' datatype='table' name='[__tableau_internal_object_id__].[dashboard!sales!data_73ED1C8ED50E48B599FBBA3FC516EFDB]' role='measure' type='quantitative' />
+      <column caption='Campaign Channel' datatype='string' name='[campaign_channel]' role='dimension' type='nominal' />
+      <column caption='Category' datatype='string' name='[category]' role='dimension' type='nominal' />
+      <column caption='City' datatype='string' name='[city]' role='dimension' semantic-role='[City].[Name]' type='nominal' />
+      <column caption='Customer Id' datatype='string' name='[customer_id]' role='dimension' type='nominal' />
+      <column caption='Customer Rating' datatype='real' name='[customer_rating]' role='measure' type='quantitative' />
+      <column caption='Customer Segment' datatype='string' name='[customer_segment]' role='dimension' type='nominal' />
+      <column caption='Delivery Days' datatype='integer' name='[delivery_days]' role='measure' type='quantitative' />
+      <column caption='Discount' datatype='real' name='[discount]' role='measure' type='quantitative' />
+      <column caption='Order Date' datatype='date' name='[order_date]' role='dimension' type='ordinal' />
+      <column caption='Order Id' datatype='string' name='[order_id]' role='dimension' type='nominal' />
+      <column caption='Product Name' datatype='string' name='[product_name]' role='dimension' type='nominal' />
+      <column caption='Profit' datatype='real' name='[profit]' role='measure' type='quantitative' />
+      <column caption='Quantity' datatype='integer' name='[quantity]' role='measure' type='quantitative' />
+      <column caption='Region' datatype='string' name='[region]' role='dimension' semantic-role='[Country].[Name]' type='nominal' />
+      <column caption='Return Flag' datatype='integer' name='[return_flag]' role='measure' type='quantitative' />
+      <column caption='Sales' datatype='real' name='[sales]' role='measure' type='quantitative' />
+      <column caption='Ship Date' datatype='date' name='[ship_date]' role='dimension' type='ordinal' />
+      <column caption='Ship Mode' datatype='string' name='[ship_mode]' role='dimension' type='nominal' />
+      <column caption='State' datatype='string' name='[state]' role='dimension' semantic-role='[State].[Name]' type='nominal' />
+      <column caption='Sub Category' datatype='string' name='[sub_category]' role='dimension' type='nominal' />
+      <group caption='Action (Category,Sub Category)' hidden='true' name='[Action (Category,Sub Category)]' name-style='unqualified' user:auto-column='sheet_link'>
+        <groupfilter function='crossjoin'>
+          <groupfilter function='level-members' level='[category]' />
+          <groupfilter function='level-members' level='[sub_category]' />
+        </groupfilter>
+      </group>
+      <group caption='Action (Shipping Delay Bucket,Ship Mode)' hidden='true' name='[Action (Shipping Delay Bucket,Ship Mode)]' name-style='unqualified' user:auto-column='sheet_link'>
+        <groupfilter function='crossjoin'>
+          <groupfilter function='level-members' level='[Calculation_1343070135627781]' />
+          <groupfilter function='level-members' level='[ship_mode]' />
+        </groupfilter>
+      </group>
+      <group caption='Action (State)' hidden='true' name='[Action (State)]' name-style='unqualified' user:auto-column='sheet_link'>
+        <groupfilter function='crossjoin'>
+          <groupfilter function='level-members' level='[state]' />
+        </groupfilter>
+      </group>
+      <drill-paths>
+        <drill-path name='state, city'>
+          <field>[state]</field>
+          <field>[city]</field>
+        </drill-path>
+      </drill-paths>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;India&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='dashboard_sales_data' id='dashboard!sales!data_73ED1C8ED50E48B599FBBA3FC516EFDB'>
+            <properties context=''>
+              <relation connection='excel-direct.0j08lk31u26mpe15na0uz093ozo9' name='dashboard_sales_data' table='[dashboard_sales_data$]' type='table'>
+                <columns gridOrigin='A1:T4201:no:A1:T4201:0' header='yes' outcome='6'>
+                  <column datatype='string' name='order_id' ordinal='0' />
+                  <column datatype='date' name='order_date' ordinal='1' />
+                  <column datatype='date' name='ship_date' ordinal='2' />
+                  <column datatype='string' name='customer_id' ordinal='3' />
+                  <column datatype='string' name='customer_segment' ordinal='4' />
+                  <column datatype='string' name='region' ordinal='5' />
+                  <column datatype='string' name='state' ordinal='6' />
+                  <column datatype='string' name='city' ordinal='7' />
+                  <column datatype='string' name='category' ordinal='8' />
+                  <column datatype='string' name='sub_category' ordinal='9' />
+                  <column datatype='string' name='product_name' ordinal='10' />
+                  <column datatype='string' name='ship_mode' ordinal='11' />
+                  <column datatype='real' name='sales' ordinal='12' />
+                  <column datatype='integer' name='quantity' ordinal='13' />
+                  <column datatype='real' name='discount' ordinal='14' />
+                  <column datatype='real' name='profit' ordinal='15' />
+                  <column datatype='integer' name='return_flag' ordinal='16' />
+                  <column datatype='integer' name='delivery_days' ordinal='17' />
+                  <column datatype='real' name='customer_rating' ordinal='18' />
+                  <column datatype='string' name='campaign_channel' ordinal='19' />
+                </columns>
+              </relation>
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+  </datasources>
+  <mapsources>
+    <mapsource name='Tableau' />
+  </mapsources>
+  <actions>
+    <action caption='Filter 2 (generated)' name='[Action2_9647B70D70A94D2CAAD99EA44DEAE60E]'>
+      <activation auto-clear='true' type='on-select' />
+      <source dashboard='ExecutiveDashboard' type='sheet' />
+      <command command='tsc:tsl-filter'>
+        <param name='special-fields' value='all' />
+        <param name='target' value='ExecutiveDashboard' />
+      </command>
+    </action>
+  </actions>
+  <worksheets>
+    <worksheet name='CategoryProfitability'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='dashboard_sales_data (dashboard_sales_data)' name='federated.0txtq1b06xm1u211slaa00vhvuqb' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0txtq1b06xm1u211slaa00vhvuqb'>
+            <column caption='Days to Ship' datatype='integer' name='[Calculation_1343070135570436]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='DATEDIFF(&apos;day&apos;, [order_date], [ship_date])' />
+            </column>
+            <column caption='Shipping Delay Bucket' datatype='string' name='[Calculation_1343070135627781]' role='dimension' type='nominal'>
+              <calculation class='tableau' formula='IF [Calculation_1343070135570436] &lt;= 1 THEN &quot;Same/Next Day&quot;&#13;&#10;ELSEIF [Calculation_1343070135570436] &lt;= 3 THEN &quot;2-3 Days&quot;&#13;&#10;ELSEIF [Calculation_1343070135570436] &lt;= 7 THEN &quot;4-7 Days&quot;&#13;&#10;ELSE &quot;8+ Days&quot;&#13;&#10;END' />
+            </column>
+            <column caption='Category' datatype='string' name='[category]' role='dimension' type='nominal' />
+            <column-instance column='[category]' derivation='None' name='[none:category:nk]' pivot='key' type='nominal' />
+            <column-instance column='[sub_category]' derivation='None' name='[none:sub_category:nk]' pivot='key' type='nominal' />
+            <column caption='Order Date' datatype='date' name='[order_date]' role='dimension' type='ordinal' />
+            <column caption='Profit' datatype='real' name='[profit]' role='measure' type='quantitative' />
+            <column caption='Sales' datatype='real' name='[sales]' role='measure' type='quantitative' />
+            <column caption='Ship Date' datatype='date' name='[ship_date]' role='dimension' type='ordinal' />
+            <column caption='Ship Mode' datatype='string' name='[ship_mode]' role='dimension' type='nominal' />
+            <column caption='State' datatype='string' name='[state]' role='dimension' semantic-role='[State].[Name]' type='nominal' />
+            <column caption='Sub Category' datatype='string' name='[sub_category]' role='dimension' type='nominal' />
+            <column-instance column='[profit]' derivation='Sum' name='[sum:profit:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[sales]' derivation='Sum' name='[sum:sales:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.0txtq1b06xm1u211slaa00vhvuqb].[Action (Shipping Delay Bucket,Ship Mode)]'>
+            <groupfilter function='reorder-dimensionality' user:ui-action-filter='[Action2_9647B70D70A94D2CAAD99EA44DEAE60E]' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate'>
+              <groupfilter function='crossjoin'>
+                <groupfilter function='member' level='[ship_mode]' member='&quot;Standard Class&quot;' />
+                <groupfilter function='union'>
+                  <groupfilter function='member' level='[Calculation_1343070135627781]' member='&quot;2-3 Days&quot;' />
+                  <groupfilter function='member' level='[Calculation_1343070135627781]' member='&quot;4-7 Days&quot;' />
+                  <groupfilter function='member' level='[Calculation_1343070135627781]' member='&quot;8+ Days&quot;' />
+                  <groupfilter function='member' level='[Calculation_1343070135627781]' member='&quot;Same/Next Day&quot;' />
+                </groupfilter>
+              </groupfilter>
+              <order>
+                <hierarchy name='[Calculation_1343070135627781]' />
+                <hierarchy name='[ship_mode]' />
+              </order>
+            </groupfilter>
+          </filter>
+          <filter class='categorical' column='[federated.0txtq1b06xm1u211slaa00vhvuqb].[Action (State)]'>
+            <groupfilter function='member' level='[state]' member='&quot;Maharashtra&quot;' user:ui-action-filter='[Action2_9647B70D70A94D2CAAD99EA44DEAE60E]' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
+          </filter>
+          <shelf-sorts>
+            <shelf-sort-v2 dimension-to-sort='[federated.0txtq1b06xm1u211slaa00vhvuqb].[none:sub_category:nk]' direction='ASC' is-on-innermost-dimension='true' measure-to-sort-by='[federated.0txtq1b06xm1u211slaa00vhvuqb].[sum:sales:qk]' shelf='rows' />
+          </shelf-sorts>
+          <slices>
+            <column>[federated.0txtq1b06xm1u211slaa00vhvuqb].[Action (Shipping Delay Bucket,Ship Mode)]</column>
+            <column>[federated.0txtq1b06xm1u211slaa00vhvuqb].[Action (State)]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='header'>
+            <format attr='height-header' value='18' />
+          </style-rule>
+          <style-rule element='mark'>
+            <encoding attr='color' field='[federated.0txtq1b06xm1u211slaa00vhvuqb].[sum:profit:qk]' palette='orange_blue_diverging_10_0' type='interpolated' />
+            <encoding attr='color' field='[federated.0txtq1b06xm1u211slaa00vhvuqb].[sum:sales:qk]' palette='red_green_gold_diverging_10_0' type='interpolated' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.0txtq1b06xm1u211slaa00vhvuqb].[sum:sales:qk]' />
+              <size column='[federated.0txtq1b06xm1u211slaa00vhvuqb].[sum:profit:qk]' />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>([federated.0txtq1b06xm1u211slaa00vhvuqb].[none:category:nk] / [federated.0txtq1b06xm1u211slaa00vhvuqb].[none:sub_category:nk])</rows>
+        <cols>[federated.0txtq1b06xm1u211slaa00vhvuqb].[sum:sales:qk]</cols>
+      </table>
+      <simple-id uuid='{E89C75E4-FB0C-4868-B40B-3CFEAD5C2F1D}' />
+    </worksheet>
+    <worksheet name='CustomerSegment'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='dashboard_sales_data (dashboard_sales_data)' name='federated.0txtq1b06xm1u211slaa00vhvuqb' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0txtq1b06xm1u211slaa00vhvuqb'>
+            <column caption='ProfitMargin' datatype='real' name='[Calculation_1343070134423552]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='SUM([profit]) / SUM([sales])' />
+            </column>
+            <column caption='Customer Segment' datatype='string' name='[customer_segment]' role='dimension' type='nominal' />
+            <column-instance column='[customer_segment]' derivation='None' name='[none:customer_segment:nk]' pivot='key' type='nominal' />
+            <column caption='Profit' datatype='real' name='[profit]' role='measure' type='quantitative' />
+            <column caption='Sales' datatype='real' name='[sales]' role='measure' type='quantitative' />
+            <column-instance column='[profit]' derivation='Sum' name='[sum:profit:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[sales]' derivation='Sum' name='[sum:sales:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Calculation_1343070134423552]' derivation='User' name='[usr:Calculation_1343070134423552:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.0txtq1b06xm1u211slaa00vhvuqb].[usr:Calculation_1343070134423552:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+          <pane id='1' selection-relaxation-option='selection-relaxation-allow' y-axis-name='[federated.0txtq1b06xm1u211slaa00vhvuqb].[sum:sales:qk]'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.0txtq1b06xm1u211slaa00vhvuqb].[usr:Calculation_1343070134423552:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+          <pane id='2' selection-relaxation-option='selection-relaxation-allow' y-axis-name='[federated.0txtq1b06xm1u211slaa00vhvuqb].[sum:profit:qk]'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.0txtq1b06xm1u211slaa00vhvuqb].[usr:Calculation_1343070134423552:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>([federated.0txtq1b06xm1u211slaa00vhvuqb].[sum:sales:qk] + [federated.0txtq1b06xm1u211slaa00vhvuqb].[sum:profit:qk])</rows>
+        <cols>[federated.0txtq1b06xm1u211slaa00vhvuqb].[none:customer_segment:nk]</cols>
+      </table>
+      <simple-id uuid='{556269EC-267E-4E00-BA91-C4907FDD66D3}' />
+    </worksheet>
+    <worksheet name='DiscountVsProfit'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='dashboard_sales_data (dashboard_sales_data)' name='federated.0txtq1b06xm1u211slaa00vhvuqb' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0txtq1b06xm1u211slaa00vhvuqb'>
+            <column caption='Days to Ship' datatype='integer' name='[Calculation_1343070135570436]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='DATEDIFF(&apos;day&apos;, [order_date], [ship_date])' />
+            </column>
+            <column caption='Shipping Delay Bucket' datatype='string' name='[Calculation_1343070135627781]' role='dimension' type='nominal'>
+              <calculation class='tableau' formula='IF [Calculation_1343070135570436] &lt;= 1 THEN &quot;Same/Next Day&quot;&#13;&#10;ELSEIF [Calculation_1343070135570436] &lt;= 3 THEN &quot;2-3 Days&quot;&#13;&#10;ELSEIF [Calculation_1343070135570436] &lt;= 7 THEN &quot;4-7 Days&quot;&#13;&#10;ELSE &quot;8+ Days&quot;&#13;&#10;END' />
+            </column>
+            <column caption='Category' datatype='string' name='[category]' role='dimension' type='nominal' />
+            <column caption='Discount' datatype='real' name='[discount]' role='measure' type='quantitative' />
+            <column-instance column='[category]' derivation='None' name='[none:category:nk]' pivot='key' type='nominal' />
+            <column-instance column='[order_id]' derivation='None' name='[none:order_id:nk]' pivot='key' type='nominal' />
+            <column caption='Order Date' datatype='date' name='[order_date]' role='dimension' type='ordinal' />
+            <column caption='Order Id' datatype='string' name='[order_id]' role='dimension' type='nominal' />
+            <column caption='Profit' datatype='real' name='[profit]' role='measure' type='quantitative' />
+            <column caption='Ship Date' datatype='date' name='[ship_date]' role='dimension' type='ordinal' />
+            <column caption='Ship Mode' datatype='string' name='[ship_mode]' role='dimension' type='nominal' />
+            <column caption='State' datatype='string' name='[state]' role='dimension' semantic-role='[State].[Name]' type='nominal' />
+            <column-instance column='[discount]' derivation='Sum' name='[sum:discount:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[profit]' derivation='Sum' name='[sum:profit:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.0txtq1b06xm1u211slaa00vhvuqb].[Action (Shipping Delay Bucket,Ship Mode)]'>
+            <groupfilter function='reorder-dimensionality' user:ui-action-filter='[Action2_9647B70D70A94D2CAAD99EA44DEAE60E]' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate'>
+              <groupfilter function='crossjoin'>
+                <groupfilter function='member' level='[ship_mode]' member='&quot;Standard Class&quot;' />
+                <groupfilter function='union'>
+                  <groupfilter function='member' level='[Calculation_1343070135627781]' member='&quot;2-3 Days&quot;' />
+                  <groupfilter function='member' level='[Calculation_1343070135627781]' member='&quot;4-7 Days&quot;' />
+                  <groupfilter function='member' level='[Calculation_1343070135627781]' member='&quot;8+ Days&quot;' />
+                  <groupfilter function='member' level='[Calculation_1343070135627781]' member='&quot;Same/Next Day&quot;' />
+                </groupfilter>
+              </groupfilter>
+              <order>
+                <hierarchy name='[Calculation_1343070135627781]' />
+                <hierarchy name='[ship_mode]' />
+              </order>
+            </groupfilter>
+          </filter>
+          <filter class='categorical' column='[federated.0txtq1b06xm1u211slaa00vhvuqb].[Action (State)]'>
+            <groupfilter function='member' level='[state]' member='&quot;Maharashtra&quot;' user:ui-action-filter='[Action2_9647B70D70A94D2CAAD99EA44DEAE60E]' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
+          </filter>
+          <slices>
+            <column>[federated.0txtq1b06xm1u211slaa00vhvuqb].[Action (Shipping Delay Bucket,Ship Mode)]</column>
+            <column>[federated.0txtq1b06xm1u211slaa00vhvuqb].[Action (State)]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane id='2' selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.0txtq1b06xm1u211slaa00vhvuqb].[none:category:nk]' />
+              <lod column='[federated.0txtq1b06xm1u211slaa00vhvuqb].[none:order_id:nk]' />
+            </encodings>
+            <trendline enable-confidence-bands='false' enable-instant-analytics='true' enabled='true' exclude-color='false' exclude-intercept='false' fit='linear' />
+          </pane>
+        </panes>
+        <rows>[federated.0txtq1b06xm1u211slaa00vhvuqb].[sum:profit:qk]</rows>
+        <cols>[federated.0txtq1b06xm1u211slaa00vhvuqb].[sum:discount:qk]</cols>
+      </table>
+      <simple-id uuid='{7B905068-6AB3-45D3-810D-E229786FB4B0}' />
+    </worksheet>
+    <worksheet name='ProfitMargin'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontsize='9'>Profit Margin</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='dashboard_sales_data (dashboard_sales_data)' name='federated.0txtq1b06xm1u211slaa00vhvuqb' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0txtq1b06xm1u211slaa00vhvuqb'>
+            <column caption='ProfitMargin' datatype='real' name='[Calculation_1343070134423552]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='SUM([profit]) / SUM([sales])' />
+            </column>
+            <column caption='Days to Ship' datatype='integer' name='[Calculation_1343070135570436]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='DATEDIFF(&apos;day&apos;, [order_date], [ship_date])' />
+            </column>
+            <column caption='Shipping Delay Bucket' datatype='string' name='[Calculation_1343070135627781]' role='dimension' type='nominal'>
+              <calculation class='tableau' formula='IF [Calculation_1343070135570436] &lt;= 1 THEN &quot;Same/Next Day&quot;&#13;&#10;ELSEIF [Calculation_1343070135570436] &lt;= 3 THEN &quot;2-3 Days&quot;&#13;&#10;ELSEIF [Calculation_1343070135570436] &lt;= 7 THEN &quot;4-7 Days&quot;&#13;&#10;ELSE &quot;8+ Days&quot;&#13;&#10;END' />
+            </column>
+            <column caption='Category' datatype='string' name='[category]' role='dimension' type='nominal' />
+            <column caption='Order Date' datatype='date' name='[order_date]' role='dimension' type='ordinal' />
+            <column caption='Profit' datatype='real' name='[profit]' role='measure' type='quantitative' />
+            <column caption='Sales' datatype='real' name='[sales]' role='measure' type='quantitative' />
+            <column caption='Ship Date' datatype='date' name='[ship_date]' role='dimension' type='ordinal' />
+            <column caption='Ship Mode' datatype='string' name='[ship_mode]' role='dimension' type='nominal' />
+            <column caption='State' datatype='string' name='[state]' role='dimension' semantic-role='[State].[Name]' type='nominal' />
+            <column caption='Sub Category' datatype='string' name='[sub_category]' role='dimension' type='nominal' />
+            <column-instance column='[Calculation_1343070134423552]' derivation='User' name='[usr:Calculation_1343070134423552:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.0txtq1b06xm1u211slaa00vhvuqb].[Action (Category,Sub Category)]'>
+            <groupfilter function='crossjoin' user:ui-action-filter='[Action2_9647B70D70A94D2CAAD99EA44DEAE60E]' user:ui-enumeration='all' user:ui-marker='enumerate'>
+              <groupfilter function='level-members' level='[category]' />
+              <groupfilter function='level-members' level='[sub_category]' />
+            </groupfilter>
+          </filter>
+          <filter class='categorical' column='[federated.0txtq1b06xm1u211slaa00vhvuqb].[Action (Shipping Delay Bucket,Ship Mode)]'>
+            <groupfilter function='reorder-dimensionality' user:ui-action-filter='[Action2_9647B70D70A94D2CAAD99EA44DEAE60E]' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate'>
+              <groupfilter function='crossjoin'>
+                <groupfilter function='member' level='[ship_mode]' member='&quot;Standard Class&quot;' />
+                <groupfilter function='union'>
+                  <groupfilter function='member' level='[Calculation_1343070135627781]' member='&quot;2-3 Days&quot;' />
+                  <groupfilter function='member' level='[Calculation_1343070135627781]' member='&quot;4-7 Days&quot;' />
+                  <groupfilter function='member' level='[Calculation_1343070135627781]' member='&quot;8+ Days&quot;' />
+                  <groupfilter function='member' level='[Calculation_1343070135627781]' member='&quot;Same/Next Day&quot;' />
+                </groupfilter>
+              </groupfilter>
+              <order>
+                <hierarchy name='[Calculation_1343070135627781]' />
+                <hierarchy name='[ship_mode]' />
+              </order>
+            </groupfilter>
+          </filter>
+          <filter class='categorical' column='[federated.0txtq1b06xm1u211slaa00vhvuqb].[Action (State)]'>
+            <groupfilter function='member' level='[state]' member='&quot;Maharashtra&quot;' user:ui-action-filter='[Action1_3356A26852824495BC8C482567293A34]' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
+          </filter>
+          <filter class='quantitative' column='[federated.0txtq1b06xm1u211slaa00vhvuqb].[usr:Calculation_1343070134423552:qk]' included-values='in-range' />
+          <slices>
+            <column>[federated.0txtq1b06xm1u211slaa00vhvuqb].[Action (State)]</column>
+            <column>[federated.0txtq1b06xm1u211slaa00vhvuqb].[usr:Calculation_1343070134423552:qk]</column>
+            <column>[federated.0txtq1b06xm1u211slaa00vhvuqb].[Action (Category,Sub Category)]</column>
+            <column>[federated.0txtq1b06xm1u211slaa00vhvuqb].[Action (Shipping Delay Bucket,Ship Mode)]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='text-format' field='[federated.0txtq1b06xm1u211slaa00vhvuqb].[usr:Calculation_1343070134423552:qk]' value='p0.00%' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.0txtq1b06xm1u211slaa00vhvuqb].[usr:Calculation_1343070134423552:qk]' />
+            </encodings>
+            <customized-label>
+              <formatted-text>
+                <run bold='true'>Profit Margin</run>
+                <run><![CDATA[
+<[federated.0txtq1b06xm1u211slaa00vhvuqb].[usr:Calculation_1343070134423552:qk]>]]></run>
+              </formatted-text>
+            </customized-label>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{C869F8E8-2750-49B9-8F03-39B383BDDA2F}' />
+    </worksheet>
+    <worksheet name='RegionalPerformance'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='dashboard_sales_data (dashboard_sales_data)' name='federated.0txtq1b06xm1u211slaa00vhvuqb' />
+          </datasources>
+          <mapsources>
+            <mapsource name='Tableau' />
+          </mapsources>
+          <datasource-dependencies datasource='federated.0txtq1b06xm1u211slaa00vhvuqb'>
+            <column caption='Days to Ship' datatype='integer' name='[Calculation_1343070135570436]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='DATEDIFF(&apos;day&apos;, [order_date], [ship_date])' />
+            </column>
+            <column caption='Shipping Delay Bucket' datatype='string' name='[Calculation_1343070135627781]' role='dimension' type='nominal'>
+              <calculation class='tableau' formula='IF [Calculation_1343070135570436] &lt;= 1 THEN &quot;Same/Next Day&quot;&#13;&#10;ELSEIF [Calculation_1343070135570436] &lt;= 3 THEN &quot;2-3 Days&quot;&#13;&#10;ELSEIF [Calculation_1343070135570436] &lt;= 7 THEN &quot;4-7 Days&quot;&#13;&#10;ELSE &quot;8+ Days&quot;&#13;&#10;END' />
+            </column>
+            <column caption='Category' datatype='string' name='[category]' role='dimension' type='nominal' />
+            <column-instance column='[region]' derivation='None' name='[none:region:nk]' pivot='key' type='nominal' />
+            <column-instance column='[state]' derivation='None' name='[none:state:nk]' pivot='key' type='nominal' />
+            <column caption='Order Date' datatype='date' name='[order_date]' role='dimension' type='ordinal' />
+            <column caption='Profit' datatype='real' name='[profit]' role='measure' type='quantitative' />
+            <column caption='Region' datatype='string' name='[region]' role='dimension' semantic-role='[Country].[Name]' type='nominal' />
+            <column caption='Sales' datatype='real' name='[sales]' role='measure' type='quantitative' />
+            <column caption='Ship Date' datatype='date' name='[ship_date]' role='dimension' type='ordinal' />
+            <column caption='Ship Mode' datatype='string' name='[ship_mode]' role='dimension' type='nominal' />
+            <column caption='State' datatype='string' name='[state]' role='dimension' semantic-role='[State].[Name]' type='nominal' />
+            <column caption='Sub Category' datatype='string' name='[sub_category]' role='dimension' type='nominal' />
+            <column-instance column='[profit]' derivation='Sum' name='[sum:profit:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[sales]' derivation='Sum' name='[sum:sales:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.0txtq1b06xm1u211slaa00vhvuqb].[Action (Category,Sub Category)]'>
+            <groupfilter function='crossjoin' user:ui-action-filter='[Action2_9647B70D70A94D2CAAD99EA44DEAE60E]' user:ui-enumeration='all' user:ui-marker='enumerate'>
+              <groupfilter function='level-members' level='[category]' />
+              <groupfilter function='level-members' level='[sub_category]' />
+            </groupfilter>
+          </filter>
+          <filter class='categorical' column='[federated.0txtq1b06xm1u211slaa00vhvuqb].[Action (Shipping Delay Bucket,Ship Mode)]'>
+            <groupfilter function='reorder-dimensionality' user:ui-action-filter='[Action2_9647B70D70A94D2CAAD99EA44DEAE60E]' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate'>
+              <groupfilter function='crossjoin'>
+                <groupfilter function='member' level='[ship_mode]' member='&quot;Standard Class&quot;' />
+                <groupfilter function='union'>
+                  <groupfilter function='member' level='[Calculation_1343070135627781]' member='&quot;2-3 Days&quot;' />
+                  <groupfilter function='member' level='[Calculation_1343070135627781]' member='&quot;4-7 Days&quot;' />
+                  <groupfilter function='member' level='[Calculation_1343070135627781]' member='&quot;8+ Days&quot;' />
+                  <groupfilter function='member' level='[Calculation_1343070135627781]' member='&quot;Same/Next Day&quot;' />
+                </groupfilter>
+              </groupfilter>
+              <order>
+                <hierarchy name='[Calculation_1343070135627781]' />
+                <hierarchy name='[ship_mode]' />
+              </order>
+            </groupfilter>
+          </filter>
+          <filter class='categorical' column='[federated.0txtq1b06xm1u211slaa00vhvuqb].[none:region:nk]'>
+            <groupfilter function='union' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate'>
+              <groupfilter function='member' level='[none:region:nk]' member='&quot;East&quot;' />
+              <groupfilter function='member' level='[none:region:nk]' member='&quot;North&quot;' />
+              <groupfilter function='member' level='[none:region:nk]' member='&quot;South&quot;' />
+              <groupfilter function='member' level='[none:region:nk]' member='&quot;West&quot;' />
+            </groupfilter>
+          </filter>
+          <slices>
+            <column>[federated.0txtq1b06xm1u211slaa00vhvuqb].[none:region:nk]</column>
+            <column>[federated.0txtq1b06xm1u211slaa00vhvuqb].[Action (Category,Sub Category)]</column>
+            <column>[federated.0txtq1b06xm1u211slaa00vhvuqb].[Action (Shipping Delay Bucket,Ship Mode)]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <encoding attr='space' class='0' field='[federated.0txtq1b06xm1u211slaa00vhvuqb].[Longitude (generated)]' field-type='quantitative' max='12201649.410139127' min='4678590.3297022171' projection='EPSG:3857' range-type='fixed' scope='cols' type='space' />
+            <encoding attr='space' class='0' field='[federated.0txtq1b06xm1u211slaa00vhvuqb].[Latitude (generated)]' field-type='quantitative' max='5102803.6581895687' min='761380.94420617749' projection='EPSG:3857' range-type='fixed' scope='rows' type='space' />
+          </style-rule>
+          <style-rule element='mark'>
+            <encoding attr='color' field='[federated.0txtq1b06xm1u211slaa00vhvuqb].[sum:sales:qk]' palette='red_green_gold_diverging_10_0' type='interpolated' />
+          </style-rule>
+          <style-rule element='map'>
+            <format attr='washout' value='0.0' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.0txtq1b06xm1u211slaa00vhvuqb].[sum:sales:qk]' />
+              <lod column='[federated.0txtq1b06xm1u211slaa00vhvuqb].[none:state:nk]' />
+              <tooltip column='[federated.0txtq1b06xm1u211slaa00vhvuqb].[sum:profit:qk]' />
+              <geometry column='[federated.0txtq1b06xm1u211slaa00vhvuqb].[Geometry (generated)]' />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.0txtq1b06xm1u211slaa00vhvuqb].[Latitude (generated)]</rows>
+        <cols>[federated.0txtq1b06xm1u211slaa00vhvuqb].[Longitude (generated)]</cols>
+      </table>
+      <simple-id uuid='{DB7EFA78-9EF9-4FB1-A482-D8AF34DDEB48}' />
+    </worksheet>
+    <worksheet name='ReturnAnalysis'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='dashboard_sales_data (dashboard_sales_data)' name='federated.0txtq1b06xm1u211slaa00vhvuqb' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0txtq1b06xm1u211slaa00vhvuqb'>
+            <column caption='Return Rate' datatype='real' name='[Calculation_1343070135115779]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='SUM(IF [return_flag] = 1 THEN 1 ELSE 0 END) / COUNT([order_id])' />
+            </column>
+            <column caption='Category' datatype='string' name='[category]' role='dimension' type='nominal' />
+            <column caption='Customer Segment' datatype='string' name='[customer_segment]' role='dimension' type='nominal' />
+            <column-instance column='[category]' derivation='None' name='[none:category:nk]' pivot='key' type='nominal' />
+            <column-instance column='[customer_segment]' derivation='None' name='[none:customer_segment:nk]' pivot='key' type='nominal' />
+            <column caption='Order Id' datatype='string' name='[order_id]' role='dimension' type='nominal' />
+            <column caption='Return Flag' datatype='integer' name='[return_flag]' role='measure' type='quantitative' />
+            <column-instance column='[Calculation_1343070135115779]' derivation='User' name='[usr:Calculation_1343070135115779:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.0txtq1b06xm1u211slaa00vhvuqb].[usr:Calculation_1343070135115779:qk]' />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>([federated.0txtq1b06xm1u211slaa00vhvuqb].[none:category:nk] / [federated.0txtq1b06xm1u211slaa00vhvuqb].[none:customer_segment:nk])</rows>
+        <cols>[federated.0txtq1b06xm1u211slaa00vhvuqb].[usr:Calculation_1343070135115779:qk]</cols>
+      </table>
+      <simple-id uuid='{D6430BB6-A632-4C07-BC45-1533A8284103}' />
+    </worksheet>
+    <worksheet name='ReturnRate'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontsize='9'>Return Rate</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='dashboard_sales_data (dashboard_sales_data)' name='federated.0txtq1b06xm1u211slaa00vhvuqb' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0txtq1b06xm1u211slaa00vhvuqb'>
+            <column caption='Return Rate' datatype='real' name='[Calculation_1343070135115779]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='SUM(IF [return_flag] = 1 THEN 1 ELSE 0 END) / COUNT([order_id])' />
+            </column>
+            <column caption='Days to Ship' datatype='integer' name='[Calculation_1343070135570436]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='DATEDIFF(&apos;day&apos;, [order_date], [ship_date])' />
+            </column>
+            <column caption='Shipping Delay Bucket' datatype='string' name='[Calculation_1343070135627781]' role='dimension' type='nominal'>
+              <calculation class='tableau' formula='IF [Calculation_1343070135570436] &lt;= 1 THEN &quot;Same/Next Day&quot;&#13;&#10;ELSEIF [Calculation_1343070135570436] &lt;= 3 THEN &quot;2-3 Days&quot;&#13;&#10;ELSEIF [Calculation_1343070135570436] &lt;= 7 THEN &quot;4-7 Days&quot;&#13;&#10;ELSE &quot;8+ Days&quot;&#13;&#10;END' />
+            </column>
+            <column caption='Category' datatype='string' name='[category]' role='dimension' type='nominal' />
+            <column caption='Order Date' datatype='date' name='[order_date]' role='dimension' type='ordinal' />
+            <column caption='Order Id' datatype='string' name='[order_id]' role='dimension' type='nominal' />
+            <column caption='Return Flag' datatype='integer' name='[return_flag]' role='measure' type='quantitative' />
+            <column caption='Ship Date' datatype='date' name='[ship_date]' role='dimension' type='ordinal' />
+            <column caption='Ship Mode' datatype='string' name='[ship_mode]' role='dimension' type='nominal' />
+            <column caption='State' datatype='string' name='[state]' role='dimension' semantic-role='[State].[Name]' type='nominal' />
+            <column caption='Sub Category' datatype='string' name='[sub_category]' role='dimension' type='nominal' />
+            <column-instance column='[Calculation_1343070135115779]' derivation='User' name='[usr:Calculation_1343070135115779:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.0txtq1b06xm1u211slaa00vhvuqb].[Action (Category,Sub Category)]'>
+            <groupfilter function='crossjoin' user:ui-action-filter='[Action2_9647B70D70A94D2CAAD99EA44DEAE60E]' user:ui-enumeration='all' user:ui-marker='enumerate'>
+              <groupfilter function='level-members' level='[category]' />
+              <groupfilter function='level-members' level='[sub_category]' />
+            </groupfilter>
+          </filter>
+          <filter class='categorical' column='[federated.0txtq1b06xm1u211slaa00vhvuqb].[Action (Shipping Delay Bucket,Ship Mode)]'>
+            <groupfilter function='reorder-dimensionality' user:ui-action-filter='[Action2_9647B70D70A94D2CAAD99EA44DEAE60E]' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate'>
+              <groupfilter function='crossjoin'>
+                <groupfilter function='member' level='[ship_mode]' member='&quot;Standard Class&quot;' />
+                <groupfilter function='union'>
+                  <groupfilter function='member' level='[Calculation_1343070135627781]' member='&quot;2-3 Days&quot;' />
+                  <groupfilter function='member' level='[Calculation_1343070135627781]' member='&quot;4-7 Days&quot;' />
+                  <groupfilter function='member' level='[Calculation_1343070135627781]' member='&quot;8+ Days&quot;' />
+                  <groupfilter function='member' level='[Calculation_1343070135627781]' member='&quot;Same/Next Day&quot;' />
+                </groupfilter>
+              </groupfilter>
+              <order>
+                <hierarchy name='[Calculation_1343070135627781]' />
+                <hierarchy name='[ship_mode]' />
+              </order>
+            </groupfilter>
+          </filter>
+          <filter class='categorical' column='[federated.0txtq1b06xm1u211slaa00vhvuqb].[Action (State)]'>
+            <groupfilter function='member' level='[state]' member='&quot;Maharashtra&quot;' user:ui-action-filter='[Action1_3356A26852824495BC8C482567293A34]' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
+          </filter>
+          <slices>
+            <column>[federated.0txtq1b06xm1u211slaa00vhvuqb].[Action (State)]</column>
+            <column>[federated.0txtq1b06xm1u211slaa00vhvuqb].[Action (Category,Sub Category)]</column>
+            <column>[federated.0txtq1b06xm1u211slaa00vhvuqb].[Action (Shipping Delay Bucket,Ship Mode)]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='text-format' field='[federated.0txtq1b06xm1u211slaa00vhvuqb].[usr:Calculation_1343070135115779:qk]' value='p0.00%' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Text' />
+            <encodings>
+              <text column='[federated.0txtq1b06xm1u211slaa00vhvuqb].[usr:Calculation_1343070135115779:qk]' />
+            </encodings>
+            <customized-label>
+              <formatted-text>
+                <run bold='true'>Return Rate</run>
+                <run><![CDATA[
+<[federated.0txtq1b06xm1u211slaa00vhvuqb].[usr:Calculation_1343070135115779:qk]>]]></run>
+              </formatted-text>
+            </customized-label>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{17D6C017-6233-48EE-A0F0-446523AA8528}' />
+    </worksheet>
+    <worksheet name='SalesTrend'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='dashboard_sales_data (dashboard_sales_data)' name='federated.0txtq1b06xm1u211slaa00vhvuqb' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0txtq1b06xm1u211slaa00vhvuqb'>
+            <column caption='Days to Ship' datatype='integer' name='[Calculation_1343070135570436]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='DATEDIFF(&apos;day&apos;, [order_date], [ship_date])' />
+            </column>
+            <column caption='Shipping Delay Bucket' datatype='string' name='[Calculation_1343070135627781]' role='dimension' type='nominal'>
+              <calculation class='tableau' formula='IF [Calculation_1343070135570436] &lt;= 1 THEN &quot;Same/Next Day&quot;&#13;&#10;ELSEIF [Calculation_1343070135570436] &lt;= 3 THEN &quot;2-3 Days&quot;&#13;&#10;ELSEIF [Calculation_1343070135570436] &lt;= 7 THEN &quot;4-7 Days&quot;&#13;&#10;ELSE &quot;8+ Days&quot;&#13;&#10;END' />
+            </column>
+            <column caption='Category' datatype='string' name='[category]' role='dimension' type='nominal' />
+            <column caption='Customer Segment' datatype='string' name='[customer_segment]' role='dimension' type='nominal' />
+            <column-instance column='[order_date]' derivation='Month' name='[mn:order_date:ok]' pivot='key' type='ordinal' />
+            <column-instance column='[category]' derivation='None' name='[none:category:nk]' pivot='key' type='nominal' />
+            <column-instance column='[customer_segment]' derivation='None' name='[none:customer_segment:nk]' pivot='key' type='nominal' />
+            <column-instance column='[region]' derivation='None' name='[none:region:nk]' pivot='key' type='nominal' />
+            <column caption='Order Date' datatype='date' name='[order_date]' role='dimension' type='ordinal' />
+            <column caption='Profit' datatype='real' name='[profit]' role='measure' type='quantitative' />
+            <column caption='Region' datatype='string' name='[region]' role='dimension' semantic-role='[Country].[Name]' type='nominal' />
+            <column caption='Sales' datatype='real' name='[sales]' role='measure' type='quantitative' />
+            <column caption='Ship Date' datatype='date' name='[ship_date]' role='dimension' type='ordinal' />
+            <column caption='Ship Mode' datatype='string' name='[ship_mode]' role='dimension' type='nominal' />
+            <column caption='State' datatype='string' name='[state]' role='dimension' semantic-role='[State].[Name]' type='nominal' />
+            <column caption='Sub Category' datatype='string' name='[sub_category]' role='dimension' type='nominal' />
+            <column-instance column='[profit]' derivation='Sum' name='[sum:profit:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[sales]' derivation='Sum' name='[sum:sales:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[order_date]' derivation='Year' name='[yr:order_date:ok]' pivot='key' type='ordinal' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.0txtq1b06xm1u211slaa00vhvuqb].[Action (Category,Sub Category)]'>
+            <groupfilter function='crossjoin' user:ui-action-filter='[Action2_9647B70D70A94D2CAAD99EA44DEAE60E]' user:ui-enumeration='all' user:ui-marker='enumerate'>
+              <groupfilter function='level-members' level='[category]' />
+              <groupfilter function='level-members' level='[sub_category]' />
+            </groupfilter>
+          </filter>
+          <filter class='categorical' column='[federated.0txtq1b06xm1u211slaa00vhvuqb].[Action (Shipping Delay Bucket,Ship Mode)]'>
+            <groupfilter function='reorder-dimensionality' user:ui-action-filter='[Action2_9647B70D70A94D2CAAD99EA44DEAE60E]' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate'>
+              <groupfilter function='crossjoin'>
+                <groupfilter function='member' level='[ship_mode]' member='&quot;Standard Class&quot;' />
+                <groupfilter function='union'>
+                  <groupfilter function='member' level='[Calculation_1343070135627781]' member='&quot;2-3 Days&quot;' />
+                  <groupfilter function='member' level='[Calculation_1343070135627781]' member='&quot;4-7 Days&quot;' />
+                  <groupfilter function='member' level='[Calculation_1343070135627781]' member='&quot;8+ Days&quot;' />
+                  <groupfilter function='member' level='[Calculation_1343070135627781]' member='&quot;Same/Next Day&quot;' />
+                </groupfilter>
+              </groupfilter>
+              <order>
+                <hierarchy name='[Calculation_1343070135627781]' />
+                <hierarchy name='[ship_mode]' />
+              </order>
+            </groupfilter>
+          </filter>
+          <filter class='categorical' column='[federated.0txtq1b06xm1u211slaa00vhvuqb].[Action (State)]'>
+            <groupfilter function='member' level='[state]' member='&quot;Maharashtra&quot;' user:ui-action-filter='[Action2_9647B70D70A94D2CAAD99EA44DEAE60E]' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
+          </filter>
+          <filter class='categorical' column='[federated.0txtq1b06xm1u211slaa00vhvuqb].[none:category:nk]'>
+            <groupfilter function='level-members' level='[none:category:nk]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <filter class='categorical' column='[federated.0txtq1b06xm1u211slaa00vhvuqb].[none:customer_segment:nk]'>
+            <groupfilter function='level-members' level='[none:customer_segment:nk]' />
+          </filter>
+          <filter class='categorical' column='[federated.0txtq1b06xm1u211slaa00vhvuqb].[none:region:nk]'>
+            <groupfilter function='level-members' level='[none:region:nk]' />
+          </filter>
+          <filter class='categorical' column='[federated.0txtq1b06xm1u211slaa00vhvuqb].[yr:order_date:ok]'>
+            <groupfilter function='union' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate'>
+              <groupfilter function='member' level='[yr:order_date:ok]' member='2024' />
+              <groupfilter function='member' level='[yr:order_date:ok]' member='2025' />
+            </groupfilter>
+          </filter>
+          <slices>
+            <column>[federated.0txtq1b06xm1u211slaa00vhvuqb].[yr:order_date:ok]</column>
+            <column>[federated.0txtq1b06xm1u211slaa00vhvuqb].[none:region:nk]</column>
+            <column>[federated.0txtq1b06xm1u211slaa00vhvuqb].[none:category:nk]</column>
+            <column>[federated.0txtq1b06xm1u211slaa00vhvuqb].[none:customer_segment:nk]</column>
+            <column>[federated.0txtq1b06xm1u211slaa00vhvuqb].[Action (Category,Sub Category)]</column>
+            <column>[federated.0txtq1b06xm1u211slaa00vhvuqb].[Action (Shipping Delay Bucket,Ship Mode)]</column>
+            <column>[federated.0txtq1b06xm1u211slaa00vhvuqb].[Action (State)]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <encoding attr='space' class='0' field='[federated.0txtq1b06xm1u211slaa00vhvuqb].[sum:profit:qk]' field-type='quantitative' fold='true' scope='rows' type='space' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.0txtq1b06xm1u211slaa00vhvuqb].[:Measure Names]' />
+            </encodings>
+          </pane>
+          <pane id='1' selection-relaxation-option='selection-relaxation-allow' y-axis-name='[federated.0txtq1b06xm1u211slaa00vhvuqb].[sum:sales:qk]'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.0txtq1b06xm1u211slaa00vhvuqb].[:Measure Names]' />
+            </encodings>
+          </pane>
+          <pane id='2' selection-relaxation-option='selection-relaxation-allow' y-axis-name='[federated.0txtq1b06xm1u211slaa00vhvuqb].[sum:profit:qk]'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.0txtq1b06xm1u211slaa00vhvuqb].[:Measure Names]' />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>([federated.0txtq1b06xm1u211slaa00vhvuqb].[sum:sales:qk] + [federated.0txtq1b06xm1u211slaa00vhvuqb].[sum:profit:qk])</rows>
+        <cols>[federated.0txtq1b06xm1u211slaa00vhvuqb].[mn:order_date:ok]</cols>
+      </table>
+      <simple-id uuid='{BE2F760A-5EC7-4A20-B5BA-91D684787B32}' />
+    </worksheet>
+    <worksheet name='ShippingPerformance'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='dashboard_sales_data (dashboard_sales_data)' name='federated.0txtq1b06xm1u211slaa00vhvuqb' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0txtq1b06xm1u211slaa00vhvuqb'>
+            <column caption='Days to Ship' datatype='integer' name='[Calculation_1343070135570436]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='DATEDIFF(&apos;day&apos;, [order_date], [ship_date])' />
+            </column>
+            <column caption='Shipping Delay Bucket' datatype='string' name='[Calculation_1343070135627781]' role='dimension' type='nominal'>
+              <calculation class='tableau' formula='IF [Calculation_1343070135570436] &lt;= 1 THEN &quot;Same/Next Day&quot;&#13;&#10;ELSEIF [Calculation_1343070135570436] &lt;= 3 THEN &quot;2-3 Days&quot;&#13;&#10;ELSEIF [Calculation_1343070135570436] &lt;= 7 THEN &quot;4-7 Days&quot;&#13;&#10;ELSE &quot;8+ Days&quot;&#13;&#10;END' />
+            </column>
+            <column-instance column='[order_id]' derivation='Count' name='[cnt:order_id:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Calculation_1343070135627781]' derivation='None' name='[none:Calculation_1343070135627781:nk]' pivot='key' type='nominal' />
+            <column-instance column='[ship_mode]' derivation='None' name='[none:ship_mode:nk]' pivot='key' type='nominal' />
+            <column caption='Order Date' datatype='date' name='[order_date]' role='dimension' type='ordinal' />
+            <column caption='Order Id' datatype='string' name='[order_id]' role='dimension' type='nominal' />
+            <column caption='Ship Date' datatype='date' name='[ship_date]' role='dimension' type='ordinal' />
+            <column caption='Ship Mode' datatype='string' name='[ship_mode]' role='dimension' type='nominal' />
+            <column caption='State' datatype='string' name='[state]' role='dimension' semantic-role='[State].[Name]' type='nominal' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.0txtq1b06xm1u211slaa00vhvuqb].[Action (State)]'>
+            <groupfilter function='member' level='[state]' member='&quot;Maharashtra&quot;' user:ui-action-filter='[Action2_9647B70D70A94D2CAAD99EA44DEAE60E]' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
+          </filter>
+          <shelf-sorts>
+            <shelf-sort-v2 dimension-to-sort='[federated.0txtq1b06xm1u211slaa00vhvuqb].[none:ship_mode:nk]' direction='DESC' is-on-innermost-dimension='true' measure-to-sort-by='[federated.0txtq1b06xm1u211slaa00vhvuqb].[cnt:order_id:qk]' shelf='columns'>
+              <sort-filter-info>
+                <sort-filter level-name='[federated.0txtq1b06xm1u211slaa00vhvuqb].[none:Calculation_1343070135627781:nk]' member-value='&quot;Same/Next Day&quot;' />
+              </sort-filter-info>
+            </shelf-sort-v2>
+          </shelf-sorts>
+          <slices>
+            <column>[federated.0txtq1b06xm1u211slaa00vhvuqb].[Action (State)]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='mark'>
+            <encoding attr='size-bar' field='[federated.0txtq1b06xm1u211slaa00vhvuqb].[cnt:order_id:qk]' field-type='quantitative' max-size='1' min-size='0.005' type='centersize' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Square' />
+            <encodings>
+              <color column='[federated.0txtq1b06xm1u211slaa00vhvuqb].[cnt:order_id:qk]' />
+              <text column='[federated.0txtq1b06xm1u211slaa00vhvuqb].[cnt:order_id:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='has-stroke' value='false' />
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-labels-line-first' value='true' />
+                <format attr='mark-labels-line-last' value='true' />
+                <format attr='mark-labels-range-min' value='true' />
+                <format attr='mark-labels-range-max' value='true' />
+                <format attr='mark-labels-mode' value='all' />
+                <format attr='mark-labels-range-scope' value='pane' />
+                <format attr='mark-labels-range-field' value='' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.0txtq1b06xm1u211slaa00vhvuqb].[none:Calculation_1343070135627781:nk]</rows>
+        <cols>[federated.0txtq1b06xm1u211slaa00vhvuqb].[none:ship_mode:nk]</cols>
+      </table>
+      <simple-id uuid='{14330751-FBC5-4B56-A640-87F0FEA0171C}' />
+    </worksheet>
+    <worksheet name='TotalSales'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontalignment='1' fontsize='9'>Total Sales</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='dashboard_sales_data (dashboard_sales_data)' name='federated.0txtq1b06xm1u211slaa00vhvuqb' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0txtq1b06xm1u211slaa00vhvuqb'>
+            <column caption='Days to Ship' datatype='integer' name='[Calculation_1343070135570436]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='DATEDIFF(&apos;day&apos;, [order_date], [ship_date])' />
+            </column>
+            <column caption='Shipping Delay Bucket' datatype='string' name='[Calculation_1343070135627781]' role='dimension' type='nominal'>
+              <calculation class='tableau' formula='IF [Calculation_1343070135570436] &lt;= 1 THEN &quot;Same/Next Day&quot;&#13;&#10;ELSEIF [Calculation_1343070135570436] &lt;= 3 THEN &quot;2-3 Days&quot;&#13;&#10;ELSEIF [Calculation_1343070135570436] &lt;= 7 THEN &quot;4-7 Days&quot;&#13;&#10;ELSE &quot;8+ Days&quot;&#13;&#10;END' />
+            </column>
+            <column caption='Category' datatype='string' name='[category]' role='dimension' type='nominal' />
+            <column caption='Order Date' datatype='date' name='[order_date]' role='dimension' type='ordinal' />
+            <column caption='Sales' datatype='real' name='[sales]' role='measure' type='quantitative' />
+            <column caption='Ship Date' datatype='date' name='[ship_date]' role='dimension' type='ordinal' />
+            <column caption='Ship Mode' datatype='string' name='[ship_mode]' role='dimension' type='nominal' />
+            <column caption='State' datatype='string' name='[state]' role='dimension' semantic-role='[State].[Name]' type='nominal' />
+            <column caption='Sub Category' datatype='string' name='[sub_category]' role='dimension' type='nominal' />
+            <column-instance column='[sales]' derivation='Sum' name='[sum:sales:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.0txtq1b06xm1u211slaa00vhvuqb].[Action (Category,Sub Category)]'>
+            <groupfilter function='crossjoin' user:ui-action-filter='[Action2_9647B70D70A94D2CAAD99EA44DEAE60E]' user:ui-enumeration='all' user:ui-marker='enumerate'>
+              <groupfilter function='level-members' level='[category]' />
+              <groupfilter function='level-members' level='[sub_category]' />
+            </groupfilter>
+          </filter>
+          <filter class='categorical' column='[federated.0txtq1b06xm1u211slaa00vhvuqb].[Action (Shipping Delay Bucket,Ship Mode)]'>
+            <groupfilter function='reorder-dimensionality' user:ui-action-filter='[Action2_9647B70D70A94D2CAAD99EA44DEAE60E]' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate'>
+              <groupfilter function='crossjoin'>
+                <groupfilter function='member' level='[ship_mode]' member='&quot;Standard Class&quot;' />
+                <groupfilter function='union'>
+                  <groupfilter function='member' level='[Calculation_1343070135627781]' member='&quot;2-3 Days&quot;' />
+                  <groupfilter function='member' level='[Calculation_1343070135627781]' member='&quot;4-7 Days&quot;' />
+                  <groupfilter function='member' level='[Calculation_1343070135627781]' member='&quot;8+ Days&quot;' />
+                  <groupfilter function='member' level='[Calculation_1343070135627781]' member='&quot;Same/Next Day&quot;' />
+                </groupfilter>
+              </groupfilter>
+              <order>
+                <hierarchy name='[Calculation_1343070135627781]' />
+                <hierarchy name='[ship_mode]' />
+              </order>
+            </groupfilter>
+          </filter>
+          <filter class='categorical' column='[federated.0txtq1b06xm1u211slaa00vhvuqb].[Action (State)]'>
+            <groupfilter function='member' level='[state]' member='&quot;Maharashtra&quot;' user:ui-action-filter='[Action1_3356A26852824495BC8C482567293A34]' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
+          </filter>
+          <slices>
+            <column>[federated.0txtq1b06xm1u211slaa00vhvuqb].[Action (State)]</column>
+            <column>[federated.0txtq1b06xm1u211slaa00vhvuqb].[Action (Category,Sub Category)]</column>
+            <column>[federated.0txtq1b06xm1u211slaa00vhvuqb].[Action (Shipping Delay Bucket,Ship Mode)]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='text-format' field='[federated.0txtq1b06xm1u211slaa00vhvuqb].[sum:sales:qk]' value='c&quot;$&quot;#,##0;(&quot;$&quot;#,##0)' />
+          </style-rule>
+          <style-rule element='label'>
+            <format attr='text-format' field='[federated.0txtq1b06xm1u211slaa00vhvuqb].[sum:sales:qk]' value='C1033%' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Text' />
+            <encodings>
+              <text column='[federated.0txtq1b06xm1u211slaa00vhvuqb].[sum:sales:qk]' />
+            </encodings>
+            <customized-label>
+              <formatted-text>
+                <run bold='true'>Total Sales</run>
+                <run>Æ&#10;</run>
+                <run bold='true'><![CDATA[<[federated.0txtq1b06xm1u211slaa00vhvuqb].[sum:sales:qk]>]]></run>
+              </formatted-text>
+            </customized-label>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{B2A101B9-8E5D-484D-9F67-EED743953D40}' />
+    </worksheet>
+  </worksheets>
+  <dashboards>
+    <dashboard enable-sort-zone-taborder='true' name='ExecutiveDashboard'>
+      <style />
+      <size sizing-mode='automatic' />
+      <datasources>
+        <datasource caption='dashboard_sales_data (dashboard_sales_data)' name='federated.0txtq1b06xm1u211slaa00vhvuqb' />
+      </datasources>
+      <datasource-dependencies datasource='federated.0txtq1b06xm1u211slaa00vhvuqb'>
+        <column caption='Category' datatype='string' name='[category]' role='dimension' type='nominal' />
+        <column caption='Customer Segment' datatype='string' name='[customer_segment]' role='dimension' type='nominal' />
+        <column-instance column='[category]' derivation='None' name='[none:category:nk]' pivot='key' type='nominal' />
+        <column-instance column='[customer_segment]' derivation='None' name='[none:customer_segment:nk]' pivot='key' type='nominal' />
+        <column-instance column='[region]' derivation='None' name='[none:region:nk]' pivot='key' type='nominal' />
+        <column caption='Region' datatype='string' name='[region]' role='dimension' semantic-role='[Country].[Name]' type='nominal' />
+      </datasource-dependencies>
+      <zones>
+        <zone h='100000' id='10' type-v2='layout-basic' w='100000' x='0' y='0'>
+          <zone h='98120' id='31' param='horz' type-v2='layout-flow' w='99034' x='483' y='940'>
+            <zone h='98120' id='26' param='horz' type-v2='layout-flow' w='88895' x='483' y='940'>
+              <zone h='98120' id='23' param='horz' type-v2='layout-flow' w='88895' x='483' y='940'>
+                <zone h='98120' id='17' param='vert' type-v2='layout-flow' w='88895' x='483' y='940'>
+                  <zone h='5875' id='18' type-v2='title' w='88895' x='483' y='940'>
+                    <zone-style>
+                      <format attr='border-color' value='#000000' />
+                      <format attr='border-style' value='none' />
+                      <format attr='border-width' value='0' />
+                      <format attr='margin' value='4' />
+                    </zone-style>
+                  </zone>
+                  <zone h='92245' id='15' type-v2='layout-basic' w='88895' x='483' y='6815' />
+                </zone>
+              </zone>
+            </zone>
+            <zone fixed-size='168' h='98120' id='30' is-fixed='true' param='vert' type-v2='layout-flow' w='10139' x='89378' y='940'>
+              <zone h='15041' id='32' name='SalesTrend' param='[federated.0txtq1b06xm1u211slaa00vhvuqb].[none:customer_segment:nk]' type-v2='filter' w='10139' x='89378' y='940'>
+                <zone-style>
+                  <format attr='border-color' value='#000000' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+              <zone h='15041' id='33' name='SalesTrend' param='[federated.0txtq1b06xm1u211slaa00vhvuqb].[none:category:nk]' type-v2='filter' w='10139' x='89378' y='15981'>
+                <zone-style>
+                  <format attr='border-color' value='#000000' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+              <zone h='17744' id='34' name='SalesTrend' param='[federated.0txtq1b06xm1u211slaa00vhvuqb].[none:region:nk]' type-v2='filter' w='10139' x='89378' y='31022'>
+                <zone-style>
+                  <format attr='border-color' value='#000000' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+              <zone h='8578' id='37' name='RegionalPerformance' pane-specification-id='0' param='[federated.0txtq1b06xm1u211slaa00vhvuqb].[sum:sales:qk]' type-v2='color' w='10139' x='89378' y='48766'>
+                <zone-style>
+                  <format attr='border-color' value='#000000' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+              <zone h='8578' id='39' name='CategoryProfitability' pane-specification-id='0' param='[federated.0txtq1b06xm1u211slaa00vhvuqb].[sum:sales:qk]' type-v2='color' w='10139' x='89378' y='57344'>
+                <zone-style>
+                  <format attr='border-color' value='#000000' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+              <zone h='8917' hidden-by-user='true' id='43' name='DiscountVsProfit' pane-specification-id='2' param='[federated.0txtq1b06xm1u211slaa00vhvuqb].[none:category:nk]' type-v2='color' w='8750' x='90833' y='53786'>
+                <zone-style>
+                  <format attr='border-color' value='#000000' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+              <zone h='8578' id='45' name='ShippingPerformance' pane-specification-id='0' param='[federated.0txtq1b06xm1u211slaa00vhvuqb].[cnt:order_id:qk]' type-v2='color' w='10139' x='89378' y='65922'>
+                <zone-style>
+                  <format attr='border-color' value='#000000' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+            </zone>
+          </zone>
+          <zone-style>
+            <format attr='border-color' value='#000000' />
+            <format attr='border-style' value='none' />
+            <format attr='border-width' value='0' />
+            <format attr='margin' value='8' />
+          </zone-style>
+        </zone>
+        <zone h='5170' id='9' name='TotalSales' show-title='false' w='22933' x='1811' y='7521'>
+          <zone-style>
+            <format attr='border-color' value='#000000' />
+            <format attr='border-style' value='solid' />
+            <format attr='border-width' value='1' />
+            <format attr='background-color' value='#f3ebf3' />
+          </zone-style>
+        </zone>
+        <zone h='4935' id='11' name='ProfitMargin' show-title='false' w='25709' x='26614' y='7168'>
+          <zone-style>
+            <format attr='border-color' value='#000000' />
+            <format attr='border-style' value='solid' />
+            <format attr='border-width' value='1' />
+            <format attr='background-color' value='#f3ebf3' />
+          </zone-style>
+        </zone>
+        <zone h='4583' id='12' name='ReturnRate' show-title='false' w='23597' x='54315' y='7286'>
+          <zone-style>
+            <format attr='border-color' value='#a0cbe8' />
+            <format attr='border-style' value='solid' />
+            <format attr='border-width' value='1' />
+            <format attr='background-color' value='#f3ebf3' />
+          </zone-style>
+        </zone>
+        <zone h='27027' id='29' name='SalesTrend' w='32046' x='1871' y='13984' />
+        <zone h='28320' id='36' name='RegionalPerformance' w='34581' x='39348' y='12926' />
+        <zone h='31375' id='38' name='CategoryProfitability' w='78274' x='845' y='41833' />
+        <zone h='26792' id='42' name='DiscountVsProfit' w='31322' x='664' y='73678' />
+        <zone h='22327' id='44' name='ShippingPerformance' w='27640' x='46711' y='74971' />
+        <zone h='2820' id='46' type-v2='dashboard-object' w='1448' x='86964' y='65922'>
+          <button action='' active-visual-state-index='1'>
+            <toggle-action>tabdoc:toggle-button-click-action window-id=&quot;{6A7F1E19-5152-409A-B227-ABF414C70A62}&quot; zone-id=&quot;46&quot; zone-ids=[43]</toggle-action>
+            <button-visual-state />
+            <button-visual-state />
+          </button>
+        </zone>
+      </zones>
+      <devicelayouts>
+        <devicelayout auto-generated='true' name='Phone'>
+          <size maxheight='1800' minheight='1800' sizing-mode='vscroll' />
+          <zones>
+            <zone h='100000' id='50' type-v2='layout-basic' w='100000' x='0' y='0'>
+              <zone h='98120' id='49' param='vert' type-v2='layout-flow' w='99034' x='483' y='940'>
+                <zone h='5875' id='18' type-v2='title' w='88895' x='483' y='940'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='38' h='4935' id='11' is-fixed='true' name='ProfitMargin' show-title='false' w='25709' x='26614' y='7168'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='solid' />
+                    <format attr='border-width' value='1' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                    <format attr='background-color' value='#f3ebf3' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='35' h='4583' id='12' is-fixed='true' name='ReturnRate' show-title='false' w='23597' x='54315' y='7286'>
+                  <zone-style>
+                    <format attr='border-color' value='#a0cbe8' />
+                    <format attr='border-style' value='solid' />
+                    <format attr='border-width' value='1' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                    <format attr='background-color' value='#f3ebf3' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='40' h='5170' id='9' is-fixed='true' name='TotalSales' show-title='false' w='22933' x='1811' y='7521'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='solid' />
+                    <format attr='border-width' value='1' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                    <format attr='background-color' value='#f3ebf3' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='227' h='28320' id='36' is-fixed='true' name='RegionalPerformance' w='34581' x='39348' y='12926'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='8578' id='37' name='RegionalPerformance' pane-specification-id='0' param='[federated.0txtq1b06xm1u211slaa00vhvuqb].[sum:sales:qk]' type-v2='color' w='10139' x='89378' y='48766'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='15041' id='32' mode='checkdropdown' name='SalesTrend' param='[federated.0txtq1b06xm1u211slaa00vhvuqb].[none:customer_segment:nk]' type-v2='filter' w='10139' x='89378' y='940'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='15041' id='33' mode='checkdropdown' name='SalesTrend' param='[federated.0txtq1b06xm1u211slaa00vhvuqb].[none:category:nk]' type-v2='filter' w='10139' x='89378' y='15981'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='17744' id='34' mode='checkdropdown' name='SalesTrend' param='[federated.0txtq1b06xm1u211slaa00vhvuqb].[none:region:nk]' type-v2='filter' w='10139' x='89378' y='31022'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='216' h='27027' id='29' is-fixed='true' name='SalesTrend' w='32046' x='1871' y='13984'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='251' h='31375' id='38' is-fixed='true' name='CategoryProfitability' w='78274' x='845' y='41833'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='8578' id='51' name='CategoryProfitability' pane-specification-id='0' param='[federated.0txtq1b06xm1u211slaa00vhvuqb].[sum:profit:qk]' type-v2='color' w='10139' x='89378' y='57344'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='215' h='26792' id='42' is-fixed='true' name='DiscountVsProfit' w='31322' x='664' y='73678'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='8917' id='43' name='DiscountVsProfit' pane-specification-id='2' param='[federated.0txtq1b06xm1u211slaa00vhvuqb].[none:category:nk]' type-v2='color' w='8750' x='90833' y='53786'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='178' h='22327' id='44' is-fixed='true' name='ShippingPerformance' w='27640' x='46711' y='74971'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='8578' id='45' name='ShippingPerformance' pane-specification-id='0' param='[federated.0txtq1b06xm1u211slaa00vhvuqb].[cnt:order_id:qk]' type-v2='color' w='10139' x='89378' y='65922'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+              </zone>
+              <zone-style>
+                <format attr='border-color' value='#000000' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='8' />
+              </zone-style>
+            </zone>
+          </zones>
+        </devicelayout>
+      </devicelayouts>
+      <simple-id uuid='{0488584A-9C77-4270-8A03-104F5B33934F}' />
+    </dashboard>
+  </dashboards>
+  <windows source-height='37'>
+    <window class='worksheet' name='SalesTrend'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card param='[federated.0txtq1b06xm1u211slaa00vhvuqb].[none:customer_segment:nk]' type='filter' />
+            <card param='[federated.0txtq1b06xm1u211slaa00vhvuqb].[none:category:nk]' type='filter' />
+            <card param='[federated.0txtq1b06xm1u211slaa00vhvuqb].[none:region:nk]' type='filter' />
+            <card pane-specification-id='1' param='[federated.0txtq1b06xm1u211slaa00vhvuqb].[:Measure Names]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{18E8A8D7-964C-4C82-93D6-54E273D37A25}' />
+    </window>
+    <window class='worksheet' name='RegionalPerformance'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.0txtq1b06xm1u211slaa00vhvuqb].[sum:sales:qk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{CDC0D5AC-1CDC-4DE2-8543-ED57001A688D}' />
+    </window>
+    <window class='worksheet' name='CategoryProfitability'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.0txtq1b06xm1u211slaa00vhvuqb].[sum:sales:qk]' type='color' />
+            <card pane-specification-id='0' param='[federated.0txtq1b06xm1u211slaa00vhvuqb].[sum:profit:qk]' type='size' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{FD9A9065-5F86-4258-A4A3-B2ED55FCECD8}' />
+    </window>
+    <window class='worksheet' name='CustomerSegment'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{5CC1BFB0-75DE-4DB1-817B-D630EB6EDEA6}' />
+    </window>
+    <window class='worksheet' name='ShippingPerformance'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.0txtq1b06xm1u211slaa00vhvuqb].[cnt:order_id:qk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{A6B3200F-D422-4DED-9580-DF0C5924D202}' />
+    </window>
+    <window class='worksheet' maximized='true' name='DiscountVsProfit'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='2' param='[federated.0txtq1b06xm1u211slaa00vhvuqb].[none:category:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{6B040545-3FA3-47CF-A9A8-C486C86EFD82}' />
+    </window>
+    <window class='worksheet' name='ReturnAnalysis'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.0txtq1b06xm1u211slaa00vhvuqb].[usr:Calculation_1343070135115779:qk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{73B17AB3-D11D-4E4B-A08E-0DD12024038C}' />
+    </window>
+    <window class='worksheet' name='TotalSales'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{9FF093CD-C0BC-4A82-A67C-90753352301A}' />
+    </window>
+    <window class='worksheet' name='ProfitMargin'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <default-map-tool-selection tool='2' />
+      </viewpoint>
+      <simple-id uuid='{264BEDFB-63D9-4389-937B-2E537CE10A28}' />
+    </window>
+    <window class='worksheet' name='ReturnRate'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{EB39C30C-5FC1-489F-B854-2D34F305AE78}' />
+    </window>
+    <window class='dashboard' name='ExecutiveDashboard'>
+      <viewpoints>
+        <viewpoint name='CategoryProfitability' />
+        <viewpoint name='DiscountVsProfit'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='ProfitMargin' />
+        <viewpoint name='RegionalPerformance'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='ReturnRate' />
+        <viewpoint name='SalesTrend'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='ShippingPerformance' />
+        <viewpoint name='TotalSales' />
+      </viewpoints>
+      <active id='36' />
+      <simple-id uuid='{6A7F1E19-5152-409A-B227-ABF414C70A62}' />
+    </window>
+  </windows>
+</workbook>
